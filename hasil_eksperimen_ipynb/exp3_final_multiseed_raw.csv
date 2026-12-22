@@ -1,0 +1,25 @@
+model,seed,hv,igd,pf_cov,feas_rate,special_compliance,first_gen_full_pf,elapsed
+Memetic LTH Baseline,500,0.817333,0.0,1.0,1.0,1.0,20,0.24926
+Memetic LTH Baseline,501,0.770333,0.023104,0.8,1.0,1.0,31,0.21209
+Memetic LTH Baseline,502,0.817333,0.0,1.0,1.0,1.0,20,0.20133
+Memetic LTH Baseline,503,0.770333,0.023104,0.8,1.0,1.0,31,0.22266
+Memetic LTH Baseline,504,0.770333,0.023104,0.8,1.0,1.0,31,0.26208
+Memetic LTH Baseline,505,0.770333,0.023104,0.8,1.0,1.0,31,0.21391
+Memetic LTH Baseline,506,0.817333,0.0,1.0,1.0,1.0,13,0.21777
+Memetic LTH Baseline,507,0.817333,0.0,1.0,1.0,1.0,10,0.20755
+Memetic LTH Baseline,508,0.817333,0.0,1.0,1.0,1.0,12,0.24622
+Memetic LTH Baseline,509,0.817333,0.0,1.0,1.0,1.0,19,0.21695
+Memetic LTH Baseline,510,0.817333,0.0,1.0,1.0,1.0,14,0.2318
+Memetic LTH Baseline,511,0.817333,0.0,1.0,1.0,1.0,21,0.1941
+Memetic LTH Tuned,500,0.817333,0.0,1.0,1.0,1.0,5,1.82198
+Memetic LTH Tuned,501,0.817333,0.0,1.0,1.0,1.0,9,1.92374
+Memetic LTH Tuned,502,0.817333,0.0,1.0,1.0,1.0,3,1.96906
+Memetic LTH Tuned,503,0.817333,0.0,1.0,1.0,1.0,21,1.7607
+Memetic LTH Tuned,504,0.817333,0.0,1.0,1.0,1.0,18,1.73528
+Memetic LTH Tuned,505,0.817333,0.0,1.0,1.0,1.0,9,2.19294
+Memetic LTH Tuned,506,0.817333,0.0,1.0,1.0,1.0,7,2.00406
+Memetic LTH Tuned,507,0.817333,0.0,1.0,1.0,1.0,10,2.20052
+Memetic LTH Tuned,508,0.817333,0.0,1.0,1.0,1.0,6,1.79091
+Memetic LTH Tuned,509,0.817333,0.0,1.0,1.0,1.0,11,1.92961
+Memetic LTH Tuned,510,0.817333,0.0,1.0,1.0,1.0,4,1.98836
+Memetic LTH Tuned,511,0.817333,0.0,1.0,1.0,1.0,7,1.98805
